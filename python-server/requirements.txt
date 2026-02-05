@@ -1,0 +1,10 @@
+flask
+python-dotenv
+ultralytics
+opencv-python
+supervision
+numpy
+langchain
+langchain-openai
+langchain-core
+openai
